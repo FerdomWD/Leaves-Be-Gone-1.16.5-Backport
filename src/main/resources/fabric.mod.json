@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "leavesbegone",
+  "version": "3.0.0",
+  "name": "Leaves Be Gone",
+  "description": "Quick leaf decay from cutting down trees. Built for great performance and mod compat!",
+  "authors": [
+    "Fuzs"
+  ],
+  "license": "MPL-2.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "fuzs.leavesbegone.LeavesBeGone"
+    ]
+  },
+  "mixins": [
+    "leavesbegone.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.25",
+    "fabric": "*",
+    "minecraft": "1.16.5",
+    "java": ">=8"
+  }
+}
